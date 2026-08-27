@@ -1,0 +1,81 @@
+/* ==========================================================================
+   NAGUL SHREE — PDF EXPORT & PRINT STYLES
+   Ensures 100% vector clarity, exact page breaks, and landscape formatting.
+   ========================================================================== */
+
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 0;
+  }
+
+  html, body {
+    width: 297mm;
+    height: 210mm;
+    margin: 0;
+    padding: 0;
+    background: #F8FAFC !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Hide HUD UI controls during print */
+  .hud-header,
+  .hud-footer-controls,
+  .thumbnail-drawer {
+    display: none !important;
+  }
+
+  .presentation-wrapper {
+    margin-top: 0 !important;
+    height: 100% !important;
+    width: 100% !important;
+    overflow: visible !important;
+  }
+
+  .slides-container {
+    position: relative !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .slide-page {
+    position: relative !important;
+    width: 297mm !important;
+    height: 210mm !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    page-break-after: always !important;
+    break-after: page !important;
+    box-sizing: border-box !important;
+    padding: 20mm 25mm !important;
+    background: #F8FAFC !important;
+  }
+}
+
+/* PDF Render Container for html2pdf generation */
+#pdf-render-wrapper {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: -9999px;
+  width: 1200px;
+  background: #F8FAFC;
+}
+
+#pdf-render-wrapper.exporting {
+  display: block;
+}
+
+.pdf-export-page {
+  width: 1200px;
+  height: 848px; /* ~A4 Landscape aspect ratio */
+  position: relative;
+  background: #F8FAFC;
+  padding: 40px 60px;
+  box-sizing: border-box;
+  page-break-after: always;
+  overflow: hidden;
+  border-bottom: 1px solid #E2E8F0;
+}

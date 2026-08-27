@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nagul Shree T — Portfolio | B.E. CSE (Cyber Security)</title>
+  
+  <!-- Premium Google Fonts: Outfit + Inter + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="./src/styles/main.css" />
+</head>
+<body class="light-theme">
+
+  <!-- Sticky Top Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="nav-container">
+      <a href="#hero" class="brand-logo">
+        <div class="logo-symbol"></div>
+        <div class="brand-text">
+          <span class="brand-name">NAGUL SHREE <span class="name-initial">T</span></span>
+          <span class="brand-sub">B.E. CSE (CYBER SECURITY)</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#profile" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#languages" class="nav-link">Languages</a>
+        <a href="#code-sandbox" class="nav-link">Sandbox</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN PORTFOLIO CONTENT -->
+  <main class="main-content">
+
+    <!-- SECTION 01: HERO -->
+    <section class="site-section hero-section" id="hero">
+      <canvas id="canvas-hero" class="section-canvas"></canvas>
+      
+      <div class="container hero-container">
+        <div class="hero-badge reveal">CYBER SECURITY & SOFTWARE ENGINEERING</div>
+        
+        <h1 class="hero-title reveal">NAGUL SHREE <span class="name-initial">T</span></h1>
+        <h2 class="hero-subtitle reveal">2ND YEAR — B.E. COMPUTER SCIENCE AND ENGINEERING (CYBER SECURITY)</h2>
+        
+        <!-- Social Profiles Directly Below Her Name -->
+        <div class="hero-social-row reveal">
+          <a href="https://www.linkedin.com/in/nagulshree-thiyagarajan-048720388" target="_blank" rel="noopener noreferrer" class="hero-social-card linkedin-card">
+            <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+            <span>LinkedIn Profile</span>
+            <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </a>
+
+          <a href="https://github.com/nagulshreethiyagarajan-ship-it" target="_blank" rel="noopener noreferrer" class="hero-social-card github-card">
+            <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+            </svg>
+            <span>GitHub Repositories</span>
+            <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </a>
+        </div>
+
+        <div class="hero-quote-box reveal">
+          <span class="quote-mark">“</span>
+          <span class="tagline-text">Learn. Build. Secure. Grow.</span>
+          <span class="quote-mark">”</span>
+        </div>
+
+        <div class="tech-pills-row reveal">
+          <div class="pill-badge"><span class="pill-dot"></span>CYBER SECURITY</div>
+          <div class="pill-badge"><span class="pill-dot"></span>DATA STRUCTURES</div>
+          <div class="pill-badge"><span class="pill-dot"></span>JAVA / C++ / PYTHON</div>
+        </div>
+
+        <div class="hero-cta-buttons reveal">
+          <a href="#projects" class="btn btn-primary">
+            <span>View Featured Projects</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><polyline points="19 12 12 19 5 12"></polyline></svg>
+          </a>
+          <a href="#code-sandbox" class="btn btn-secondary">
+            <span>Try Live Code Sandbox</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02: PROFILE -->
+    <section class="site-section profile-section" id="profile">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / PROFILE</span>
+          <h2 class="section-heading">CYBER SECURITY & ENGINEERING MINDSET</h2>
+          <div class="editorial-line"></div>
+        </div>
+
+        <div class="grid-2col align-center">
+          <div class="profile-text-content reveal">
+            <p class="lead-bio">
+              “I am <strong>Nagul Shree <span class="name-initial">T</span></strong>, a 2nd-year B.E. Computer Science and Engineering (Cyber Security) student at <strong>M. Kumarasamy College of Engineering, Karur</strong>. I have a strong interest in programming, network defense, data structures, and software development. I enjoy building practical software like Python Library Management Systems and Stack-Based Mobile Call Log Managers, and am currently working on an Intelligent Patient Appointment Optimization Framework using Predictive Analysis in Java.”
+            </p>
+
+            <div class="attributes-grid">
+              <div class="attr-card hover-lift">
+                <span class="attr-num">01</span>
+                <h3>Cyber Security & Defense</h3>
+                <p>Vulnerability analysis, security principles, and network protection.</p>
+              </div>
+              <div class="attr-card hover-lift">
+                <span class="attr-num">02</span>
+                <h3>Data Structures & Logic</h3>
+                <p>LIFO stack algorithms and efficient call history memory operations.</p>
+              </div>
+              <div class="attr-card hover-lift">
+                <span class="attr-num">03</span>
+                <h3>Predictive Analytics & Java</h3>
+                <p>Healthcare schedule optimization using predictive data models.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="profile-visual-box reveal">
+            <div class="profile-photo-wrapper">
+              <img src="/nagul-shree-photo.jpg" alt="Nagul Shree T — Profile Portrait" class="profile-photo-img" />
+              <div class="profile-photo-glow"></div>
+            </div>
+
+            <!-- Social Profile Links Below Her Photo -->
+            <div class="profile-social-row">
+              <a href="https://www.linkedin.com/in/nagulshree-thiyagarajan-048720388" target="_blank" rel="noopener noreferrer" class="profile-social-badge linkedin-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://github.com/nagulshreethiyagarajan-ship-it" target="_blank" rel="noopener noreferrer" class="profile-social-badge github-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: EDUCATION -->
+    <section class="site-section education-section" id="education">
+      <div class="container">
+        <div class="section-header center-text reveal">
+          <span class="section-tag">02 / EDUCATION</span>
+          <h2 class="section-heading">B.E. COMPUTER SCIENCE AND ENGINEERING (CYBER SECURITY)</h2>
+          <p class="section-subtext">
+            Studying at <strong>M. Kumarasamy College of Engineering, Karur</strong> (2nd Year) — Developing core strengths in computer science, cyber security, data structures, and predictive optimization.
+          </p>
+        </div>
+
+        <div class="futuristic-timeline-container reveal" id="education-timeline">
+          <div class="timeline-track-bar">
+            <div class="timeline-progress-fill" id="timeline-progress"></div>
+          </div>
+
+          <div class="timeline-nodes-grid">
+            <div class="timeline-step" data-step="1">
+              <div class="node-circle"><span class="node-code">01</span></div>
+              <div class="node-content">
+                <h3>FOUNDATION</h3>
+                <p>MKCE Academic Base: CS & Programming Fundamentals.</p>
+              </div>
+            </div>
+
+            <div class="timeline-step" data-step="2">
+              <div class="node-circle"><span class="node-code">02</span></div>
+              <div class="node-content">
+                <h3>2ND YEAR CSE</h3>
+                <p>Specialization in Cyber Security, Data Structures & Java/C++.</p>
+              </div>
+            </div>
+
+            <div class="timeline-step" data-step="3">
+              <div class="node-circle"><span class="node-code">03</span></div>
+              <div class="node-content">
+                <h3>PROJECT PRACTICE</h3>
+                <p>Python Library System & Stack Call Log Manager.</p>
+              </div>
+            </div>
+
+            <div class="timeline-step" data-step="4">
+              <div class="node-circle"><span class="node-code">04</span></div>
+              <div class="node-content">
+                <h3>ADVANCED RESEARCH</h3>
+                <p>Intelligent Patient Appointment Optimization Framework.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: TECHNICAL SKILLS DASHBOARD -->
+    <section class="site-section skills-section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 / TECHNICAL SKILLS</span>
+          <h2 class="section-heading">DEVELOPER & SECURITY HUD DASHBOARD</h2>
+          <div class="editorial-line"></div>
+        </div>
+
+        <div class="hud-skills-grid">
+          <!-- CYBER SECURITY -->
+          <div class="hud-skill-card hover-lift reveal" id="skill-card-java">
+            <div class="hud-card-header">
+              <span class="hud-tech-name">CYBER SECURITY</span>
+              <span class="hud-level-pill">INTERMEDIATE</span>
+            </div>
+            <div class="hud-radar-visual">
+              <svg viewBox="0 0 120 120" class="hud-circle-svg">
+                <circle cx="60" cy="60" r="50" class="svg-bg-ring"></circle>
+                <circle cx="60" cy="60" r="50" class="svg-meter-ring ring-java"></circle>
+                <text x="60" y="65" text-anchor="middle" class="svg-text">SEC</text>
+              </svg>
+            </div>
+            <div class="hud-card-code">
+              <code>class SecurityAudit { VerifyIntegrity() }</code>
+            </div>
+            <div class="hud-card-footer">
+              <span>MODULE // 01</span>
+              <span>VERIFIED</span>
+            </div>
+          </div>
+
+          <!-- C PROGRAMMING -->
+          <div class="hud-skill-card hover-lift reveal" id="skill-card-cpp">
+            <div class="hud-card-header">
+              <span class="hud-tech-name">C PROGRAMMING</span>
+              <span class="hud-level-pill">INTERMEDIATE</span>
+            </div>
+            <div class="hud-radar-visual">
+              <svg viewBox="0 0 120 120" class="hud-circle-svg">
+                <circle cx="60" cy="60" r="50" class="svg-bg-ring"></circle>
+                <circle cx="60" cy="60" r="50" class="svg-meter-ring ring-cpp"></circle>
+                <text x="60" y="65" text-anchor="middle" class="svg-text">C LANG</text>
+              </svg>
+            </div>
+            <div class="hud-card-code">
+              <code>int main() { printf("Cyber Security System"); }</code>
+            </div>
+            <div class="hud-card-footer">
+              <span>MODULE // 02</span>
+              <span>VERIFIED</span>
+            </div>
+          </div>
+
+          <!-- JAVA & PYTHON -->
+          <div class="hud-skill-card hover-lift reveal" id="skill-card-python">
+            <div class="hud-card-header">
+              <span class="hud-tech-name">JAVA & PYTHON</span>
+              <span class="hud-level-pill">INTERMEDIATE</span>
+            </div>
+            <div class="hud-radar-visual">
+              <svg viewBox="0 0 120 120" class="hud-circle-svg">
+                <circle cx="60" cy="60" r="50" class="svg-bg-ring"></circle>
+                <circle cx="60" cy="60" r="50" class="svg-meter-ring ring-python"></circle>
+                <text x="60" y="65" text-anchor="middle" class="svg-text">DEV</text>
+              </svg>
+            </div>
+            <div class="hud-card-code">
+              <code>def predict_optimization(): return plan</code>
+            </div>
+            <div class="hud-card-footer">
+              <span>MODULE // 03</span>
+              <span>VERIFIED</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05: PROGRAMMING LANGUAGES SHOWCASE -->
+    <section class="site-section languages-section" id="languages">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">PROGRAMMING & PROJECT ARCHITECTURE</span>
+          <h2 class="section-heading">CORE ENGINEERING PROJECTS</h2>
+          <div class="editorial-line"></div>
+        </div>
+
+        <div class="lang-showcase-stack">
+          <!-- JAVA (CURRENTLY WORKING ON) -->
+          <div class="lang-card hover-lift reveal">
+            <div class="lang-info">
+              <span class="lang-tag">01 // JAVA — CURRENTLY WORKING ON</span>
+              <h3>Intelligent Patient Appointment Optimization Framework</h3>
+              <p>Predictive analysis framework in Java designed to optimize doctor schedules and reduce patient wait times.</p>
+              <div class="tech-spec-grid">
+                <div class="spec-box"><span class="spec-label">STATUS</span><span class="spec-val">Currently Working On</span></div>
+                <div class="spec-box"><span class="spec-label">TECH</span><span class="spec-val">Java, Predictive Analysis</span></div>
+              </div>
+            </div>
+            <div class="lang-visual">
+              <div class="digital-arch-container" id="java-arch-diagram">
+                <div class="arch-node arch-root"><span>PREDICTIVE ENGINE</span></div>
+                <div class="arch-connector"></div>
+                <div class="arch-row">
+                  <div class="arch-node"><span>Appointment Queue</span></div>
+                  <div class="arch-node"><span>Predictive Model</span></div>
+                </div>
+                <div class="arch-code-block">
+                  <pre><code>public class PatientAppointmentOptimizer {
+  public static void main(String[] args) {
+    System.out.println("Predictive Schedule Optimization");
+  }
+}</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- DATA STRUCTURES -->
+          <div class="lang-card hover-lift reveal">
+            <div class="lang-info">
+              <span class="lang-tag cpp-tag">02 // DATA STRUCTURES</span>
+              <h3>Stack-Based Mobile Call Log System</h3>
+              <p>Mobile call record management system built using Data Structures (LIFO Stack) to process call history pops.</p>
+              <div class="blueprint-annotations">
+                <div class="annot-item"><span class="annot-badge">DS-01</span> Stack LIFO Logic</div>
+                <div class="annot-item"><span class="annot-badge">DS-02</span> Call Log Memory</div>
+              </div>
+            </div>
+            <div class="lang-visual">
+              <div class="blueprint-diagram-container" id="cpp-blueprint">
+                <svg viewBox="0 0 400 240" class="blueprint-svg">
+                  <rect x="40" y="30" width="130" height="60" class="bp-rect" />
+                  <text x="105" y="65" text-anchor="middle" class="bp-text">LIFO STACK PUSH</text>
+                  <rect x="230" y="30" width="130" height="60" class="bp-rect" />
+                  <text x="295" y="65" text-anchor="middle" class="bp-text">POP CALL LOG</text>
+                  <path d="M 170 60 L 230 60" class="bp-path" />
+                  <rect x="135" y="140" width="130" height="70" class="bp-rect-active" />
+                  <text x="200" y="180" text-anchor="middle" class="bp-text-active">MOBILE CALL LOG</text>
+                  <path d="M 105 90 L 200 140" class="bp-path" />
+                  <path d="M 295 90 L 200 140" class="bp-path" />
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- PYTHON -->
+          <div class="lang-card hover-lift reveal">
+            <div class="lang-info">
+              <span class="lang-tag python-tag">03 // PYTHON</span>
+              <h3>Library Management System</h3>
+              <p>Automated book inventory and library management system built with Python, featuring file records and issue tracking.</p>
+              <div class="python-tags">
+                <span class="py-tag">Library System</span>
+                <span class="py-tag">Book Automation</span>
+                <span class="py-tag">File Handling</span>
+              </div>
+            </div>
+            <div class="lang-visual">
+              <div class="python-flow-container">
+                <canvas id="canvas-python" class="python-canvas"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06: INTERACTIVE LIVE CODE SANDBOX -->
+    <section class="site-section sandbox-section" id="code-sandbox">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">PROJECT CODE PLAYGROUND</span>
+          <h2 class="section-heading">INTERACTIVE PROJECT CODE SANDBOX</h2>
+          <p class="section-subtext">Click below to test Nagul Shree T's real project code snippets live in the browser.</p>
+          <div class="editorial-line"></div>
+        </div>
+
+        <div class="sandbox-box reveal">
+          <div class="sandbox-tabs">
+            <button class="sandbox-tab active" data-lang="java">JAVA OPTIMIZATION</button>
+            <button class="sandbox-tab" data-lang="cpp">DATA STRUCTURES (STACK)</button>
+            <button class="sandbox-tab" data-lang="python">PYTHON LIBRARY SYSTEM</button>
+          </div>
+
+          <div class="sandbox-window">
+            <div class="sandbox-editor">
+              <div class="editor-header">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="file-name" id="sandbox-filename">PatientAppointmentOptimizer.java</span>
+              </div>
+              <pre class="editor-code"><code id="sandbox-code-display">// Select project tab to view code snippet</code></pre>
+            </div>
+
+            <div class="sandbox-terminal">
+              <div class="terminal-header">
+                <span>TERMINAL OUTPUT</span>
+                <button class="run-btn" id="btn-run-code">▶ RUN PROJECT SCRIPT</button>
+              </div>
+              <div class="terminal-body" id="sandbox-output">
+                <span class="term-line prompt">&gt; System ready. Click "RUN PROJECT SCRIPT" to execute.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 07: PROJECTS SHOWCASE -->
+    <section class="site-section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">REAL-WORLD PROJECTS</span>
+          <h2 class="section-heading">FEATURED ENGINEERING PROJECTS</h2>
+          <div class="editorial-line"></div>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- PROJECT 1: JAVA CURRENT WORK -->
+          <div class="project-card hover-lift reveal">
+            <div class="project-badge">JAVA / PREDICTIVE ANALYTICS</div>
+            <h3>Intelligent Patient Appointment Optimization Framework</h3>
+            <p>Healthcare scheduling framework using Java and predictive analysis to optimize doctor appointments and reduce patient wait times.</p>
+            <div class="project-tags">
+              <span>Java</span><span>Predictive Analysis</span><span>Optimization</span><span>Status: In Progress</span>
+            </div>
+          </div>
+
+          <!-- PROJECT 2: DATA STRUCTURES STACK CALL LOG -->
+          <div class="project-card hover-lift reveal">
+            <div class="project-badge">DATA STRUCTURES / STACK</div>
+            <h3>Stack-Based Mobile Call Log System</h3>
+            <p>Mobile call log manager built with C++ Data Structures (LIFO Stack) to process incoming, outgoing, and missed call history.</p>
+            <div class="project-tags">
+              <span>Data Structures</span><span>LIFO Stack</span><span>Call History</span><span>Completed</span>
+            </div>
+          </div>
+
+          <!-- PROJECT 3: PYTHON LIBRARY SYSTEM -->
+          <div class="project-card hover-lift reveal">
+            <div class="project-badge">PYTHON / AUTOMATION</div>
+            <h3>Library Management System</h3>
+            <p>Automated book inventory and library record system built with Python, featuring book issue tracking and member logs.</p>
+            <div class="project-tags">
+              <span>Python</span><span>Library System</span><span>File Records</span><span>Completed</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 08: PROBLEM SOLVING -->
+    <section class="site-section problem-section" id="problem-solving">
+      <div class="container">
+        <div class="section-header center-text reveal">
+          <span class="section-tag">04 / PROBLEM SOLVING</span>
+          <h2 class="section-heading">TURNING CHALLENGES INTO LOGICAL SOLUTIONS</h2>
+        </div>
+
+        <div class="ps-transformation-flow reveal" id="ps-flow">
+          <div class="ps-step-box hover-lift" data-ps="1">
+            <div class="ps-icon">01</div>
+            <h3>IDENTIFY</h3>
+            <p>Identify problem constraints & dataset requirements.</p>
+          </div>
+          <div class="ps-arrow">→</div>
+          <div class="ps-step-box hover-lift" data-ps="2">
+            <div class="ps-icon">02</div>
+            <h3>ANALYZE</h3>
+            <p>Deconstruct logic into stack or predictive models.</p>
+          </div>
+          <div class="ps-arrow">→</div>
+          <div class="ps-step-box hover-lift" data-ps="3">
+            <div class="ps-icon">03</div>
+            <h3>LOGIC</h3>
+            <p>Apply Java / C++ / Python algorithms.</p>
+          </div>
+          <div class="ps-arrow">→</div>
+          <div class="ps-step-box hover-lift ps-active" data-ps="4">
+            <div class="ps-icon">04</div>
+            <h3>SOLUTION</h3>
+            <p>Deploy optimized, functional software system.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 09: COMMUNICATION -->
+    <section class="site-section comm-section" id="communication">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 / COMMUNICATION</span>
+          <h2 class="section-heading">CLEAR COMMUNICATION & TEAMWORK</h2>
+          <div class="editorial-line"></div>
+        </div>
+
+        <div class="grid-2col align-center">
+          <div class="comm-text-content reveal">
+            <div class="quote-callout-box">
+              <span class="quote-symbol">“</span>
+              <p class="quote-main">
+                Good ideas become powerful when they are communicated clearly.
+              </p>
+            </div>
+            <p class="comm-body">
+              Nagul Shree T has good communication skills and is comfortable explaining technical concepts, discussing project ideas, collaborating with peers at MKCE Karur, and working effectively as part of an engineering team.
+            </p>
+          </div>
+
+          <div class="comm-visual-box reveal">
+            <div class="comm-dashboard-real">
+              <div class="comm-dash-header">
+                <div class="dash-status">
+                  <span class="pulse-dot"></span>
+                  <span>TEAM SIGNAL & TELEMETRY STREAM</span>
+                </div>
+                <span class="dash-badge">SYNC: 100%</span>
+              </div>
+              <div class="comm-dash-body">
+                <canvas id="canvas-comm" class="comm-canvas"></canvas>
+                <div class="comm-stats-row">
+                  <div class="stat-box">
+                    <span class="stat-num">99.8%</span>
+                    <span class="stat-label">Signal Clarity</span>
+                  </div>
+                  <div class="stat-box">
+                    <span class="stat-num">12 ms</span>
+                    <span class="stat-label">Sync Latency</span>
+                  </div>
+                  <div class="stat-box">
+                    <span class="stat-num">5 Active</span>
+                    <span class="stat-label">Team Nodes</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 10: STRENGTHS -->
+    <section class="site-section strengths-section" id="strengths">
+      <div class="container">
+        <div class="section-header center-text reveal">
+          <span class="section-tag">06 / STRENGTHS</span>
+          <h2 class="section-heading">CORE COMPETENCIES & STRENGTHS</h2>
+          <p class="section-subtext">Key professional qualities and engineering attributes defining Nagul Shree T's mindset.</p>
+        </div>
+
+        <div class="strengths-grid-clean reveal">
+          <div class="strength-card hover-lift">
+            <div class="strength-icon">
+              <svg class="tech-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <h3>Quick Learner</h3>
+            <p>Rapidly grasps new programming languages, security frameworks, and software tools.</p>
+          </div>
+
+          <div class="strength-card hover-lift">
+            <div class="strength-icon">
+              <svg class="tech-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18h6M10 22h4M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1.55.6 2.95 1.5 4 .76.76 1.23 1.52 1.41 2.5"></path>
+              </svg>
+            </div>
+            <h3>Creative Thinker</h3>
+            <p>Approaches complex problems with innovative logic and out-of-the-box solutions.</p>
+          </div>
+
+          <div class="strength-card hover-lift">
+            <div class="strength-icon">
+              <svg class="tech-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <circle cx="12" cy="12" r="6"></circle>
+                <circle cx="12" cy="12" r="2"></circle>
+              </svg>
+            </div>
+            <h3>Problem Solver</h3>
+            <p>Deconstructs technical challenges into structured, algorithmic step-by-step solutions.</p>
+          </div>
+
+          <div class="strength-card hover-lift">
+            <div class="strength-icon">
+              <svg class="tech-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3>Team Player</h3>
+            <p>Collaborates effectively with peers, shares technical insights, and supports team goals.</p>
+          </div>
+
+          <div class="strength-card hover-lift">
+            <div class="strength-icon">
+              <svg class="tech-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path>
+                <path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path>
+              </svg>
+            </div>
+            <h3>Self-Motivated</h3>
+            <p>Driven to continuously upgrade skills and independently build real-world projects.</p>
+          </div>
+
+          <div class="strength-card hover-lift">
+            <div class="strength-icon">
+              <svg class="tech-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="23 4 23 10 17 10"></polyline>
+                <polyline points="1 20 1 14 7 14"></polyline>
+                <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+              </svg>
+            </div>
+            <h3>Adaptable</h3>
+            <p>Flexibly adapts to evolving technologies, new environments, and project requirements.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 12: CAREER ROADMAP -->
+    <section class="site-section career-section" id="career">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">07 / CAREER OBJECTIVE</span>
+          <h2 class="section-heading">FUTURE VISION & ROADMAP</h2>
+          <div class="editorial-line"></div>
+        </div>
+
+        <div class="career-text-box reveal">
+          <p>
+            “To build a successful career in the technology field by strengthening my programming and cyber security skills, gaining practical experience, developing innovative solutions, and continuously learning modern technologies.”
+          </p>
+        </div>
+
+        <div class="career-roadmap-flex reveal" id="career-roadmap">
+          <div class="crm-stage" data-stage="1"><span class="crm-num">01</span><span class="crm-label">LEARN</span></div>
+          <div class="crm-line"></div>
+          <div class="crm-stage" data-stage="2"><span class="crm-num">02</span><span class="crm-label">BUILD</span></div>
+          <div class="crm-line"></div>
+          <div class="crm-stage" data-stage="3"><span class="crm-num">03</span><span class="crm-label">EXPLORE</span></div>
+          <div class="crm-line"></div>
+          <div class="crm-stage" data-stage="4"><span class="crm-num">04</span><span class="crm-label">INNOVATE</span></div>
+          <div class="crm-line"></div>
+          <div class="crm-stage" data-stage="5"><span class="crm-num">05</span><span class="crm-label">GROW</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 13: CONTACT & CONNECT -->
+    <section class="site-section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header center-text reveal">
+          <span class="section-tag">GET IN TOUCH</span>
+          <h2 class="section-heading">CONNECT WITH NAGUL SHREE <span class="name-initial">T</span></h2>
+          <p class="section-subtext">Open for software engineering opportunities, internships, and technical collaborations.</p>
+        </div>
+
+        <div class="contact-grid social-contact-grid reveal">
+          <!-- LINKEDIN PROFILE CARD -->
+          <div class="contact-card hover-lift">
+            <div class="contact-icon linkedin-icon">
+              <svg class="tech-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </div>
+            <h3>LinkedIn Profile</h3>
+            <p>nagulshree-thiyagarajan</p>
+            <a href="https://www.linkedin.com/in/nagulshree-thiyagarajan-048720388" target="_blank" rel="noopener noreferrer" class="btn-contact-social linkedin-btn">
+              <span>Connect on LinkedIn</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+          </div>
+
+          <!-- GITHUB PROFILE CARD -->
+          <div class="contact-card hover-lift">
+            <div class="contact-icon github-icon">
+              <svg class="tech-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+            </div>
+            <h3>GitHub Profile</h3>
+            <p>nagulshreethiyagarajan-ship-it</p>
+            <a href="https://github.com/nagulshreethiyagarajan-ship-it" target="_blank" rel="noopener noreferrer" class="btn-contact-social github-btn">
+              <span>View GitHub Code</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+          </div>
+
+          <!-- ACADEMIC INSTITUTION CARD -->
+          <div class="contact-card hover-lift">
+            <div class="contact-icon">
+              <svg class="tech-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <h3>Academic Institution</h3>
+            <p>M. Kumarasamy College of Engineering, Karur</p>
+            <span class="contact-badge">2nd Year B.E. CSE (Cyber Security)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 14: CLOSING FOOTER -->
+    <footer class="site-footer" id="closing">
+      <div class="container center-text">
+        <div class="closing-words-container reveal" id="closing-words">
+          <span class="c-word c-word-1">LEARN.</span>
+          <span class="c-word c-word-2">BUILD.</span>
+          <span class="c-word c-word-3">SECURE.</span>
+          <span class="c-word c-word-4">GROW.</span>
+        </div>
+
+        <div class="closing-divider"></div>
+
+        <h2 class="closing-name">NAGUL SHREE <span class="name-initial">T</span></h2>
+        <p class="closing-sub">2ND YEAR B.E. COMPUTER SCIENCE AND ENGINEERING (CYBER SECURITY)</p>
+        <p class="closing-sub" style="margin-top:-30px; font-size:0.75rem;">M. KUMARASAMY COLLEGE OF ENGINEERING, KARUR</p>
+
+        <div class="footer-bottom-meta">
+          <span>&copy; 2026 NAGUL SHREE T. ALL RIGHTS RESERVED.</span>
+          <a href="#hero" class="scroll-top-btn" title="Back to Top">
+            ↑ TOP
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <script type="module" src="./src/js/app.js"></script>
+</body>
+</html>
